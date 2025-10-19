@@ -1,0 +1,126 @@
+.container{
+    max-width: 1350px;
+    margin: 0 auto;
+    margin-top: 2rem;
+}
+.userInfo{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 0.4rem;
+}
+
+.container ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 0.4rem;
+}
+.container ul li{
+    display: flex;
+    align-items: center;
+    color: #97A3B6;
+}
+.container .info li{
+    background-color: #111729;
+    padding: 1rem;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.25rem;
+}
+.info{
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+.name{
+    font-size: 2rem;
+    color: white;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.link{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    background-color: #111729;
+    border-radius: 10px;
+}
+.list{
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.list div{
+    padding: 1.5rem;
+    border-radius: 10px;
+    background-color: #1D1B48;
+    width: 45%;
+}
+.newName{
+    font-size: 1.25rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+.description{
+    color: white;
+    
+    margin-bottom: 1rem;
+}
+.svg{
+    width: 65%;
+}
+.avatar{
+    width: 20%;
+    border-radius: 10px;
+}
+.all{
+    text-align: center;
+    margin-top: 4rem;
+    color: #CDD5E0;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+@media screen and (max-width:600px){
+    .container{
+        max-width: 375px;
+    }
+    .container ul{
+        align-items: flex-start;
+    }
+    .userInfo{
+        flex-direction: column;
+        align-items: flex-start;
+        margin-left: 20px;
+    }
+    .info{
+        flex-direction: column;
+    }
+    .avatar{
+        width: 50%;
+        margin-left: 20px;
+    }
+    .list{
+        flex-direction: column;
+    }
+    .list div{
+        width: 90%;
+    }
+    .name{
+        text-align: center;
+        font-size: 1.75rem;
+    }
+    .link{
+        margin-left: 20px;
+    }
+}
+@media screen and (min-width:768px) and (max-width:1024px){
+    .container{
+        max-width: 768px;
+        margin: 20px auto;
+    }
+    
+}

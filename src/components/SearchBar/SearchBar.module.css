@@ -1,0 +1,39 @@
+.form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.section {
+  background-image: url(../../assets/hero-image-github-profile.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 25vh;
+  position: relative;
+}
+.form input {
+    margin-top: 1rem;
+    padding: 10px 80px 10px 48px;
+    border-radius: 10px;
+    background-color: #20293a;
+    border: none;
+    color: white;
+    position: relative;
+}
+
+.form .btn {
+    position: absolute;
+    top: 26px;
+    left: 10px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    z-index: 2;
+}
+.form .btn img {
+    display: block;
+    width: 20px;
+    height: 20px;
+}
